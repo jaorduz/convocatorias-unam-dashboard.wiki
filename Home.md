@@ -44,9 +44,8 @@ El sistema:
 
 Acceder al sistema de consulta:
 
-
-🔗 <a href="https://smcfesacatlanunam.streamlit.app/" target="_blank">Acceder al Dashboard</a> La contraseña se comparte con la comunidad de la <a href="https://www.acatlan.unam.mx/" target="_blank">FES Acatlán</a>.
-
+🔗 [Acceder al Dashboard](https://smcfesacatlanunam.streamlit.app/) (se abre en nueva pestaña). Debes ser parte de la comunidad  
+[FES Acatlán](https://www.acatlan.unam.mx/) para tener accesso.
 
 ---
 
